@@ -1,0 +1,46 @@
+
+
+POST http://localhost:3000/ciudades
+Content-Type: application/json
+
+{
+  "nombre": "san fco"
+}
+
+GET http://localhost:3000/ciudades
+
+
+PUT http://localhost:3000/ciudades/1
+Content-Type: application/json
+
+{
+  "nombre": "san juan"
+}
+
+
+DELETE http://localhost:3000/ciudades/1
+
+
+
+
+POST http://localhost:3000/atletas
+Content-Type: application/json
+
+{
+  "dni": 12345678,
+  "nombre": "juan perez",
+  "tiempo": "1h 11m 44s",
+  "posicion": 1,
+  "ciudadId": 2
+}
+
+PUT http://localhost:3000/atletas/1
+Content-Type: application/json
+
+{
+  "posicion": 3,
+  "ciudadId": 2
+}
+
+
+DELETE http://localhost:3000/atletas/1
